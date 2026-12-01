@@ -1,0 +1,30 @@
+{
+  "model": "X10",
+  "slug": "x10",
+  "processor": "Unknown",
+  "file": "FPUPDATE.DAT",
+  "version": "2.01",
+  "kind": 4,
+  "status": "CFW-FULL",
+  "sha256": "bfa394d40b7e9cdda2fd78ac1e5ebe21dbe1e41dbb1d6cc615b88d6c10295897",
+  "streams": [
+    {
+      "file": "stream_00_0xcc25c.bin",
+      "offsetHex": "0xcc25c",
+      "wordBits": 32,
+      "baseHex": "0x5a4400",
+      "entryHex": "0x5e0db8",
+      "gzName": "stream_00_0xcc25c.c.gz",
+      "funcs": 1
+    },
+    {
+      "file": "stream_01_0x1c025c.bin",
+      "offsetHex": "0x1c025c",
+      "wordBits": 32,
+      "baseHex": "0xde0000",
+      "entryHex": "0xf04e58",
+      "gzName": "stream_01_0x1c025c.c.gz",
+      "funcs": 1
+    }
+  ]
+}
